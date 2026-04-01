@@ -1,0 +1,23 @@
+[
+    {
+      "id": "quiet-encounter",
+      "lengths": ["short", "medium"],
+      "protagonists": ["Nina", "Arjun", "Lina", "Rahul"],
+      "antagonists": ["The Clock", "A Stranger", "Silence", "A Memory"],
+      "body": "INT. TRAIN - NIGHT\n\n{{PROTAG}} sits across from a stranger. The carriage hums. The city lights smear outside.\n\nA beat.\n\n{{PROTAG}} (soft)\nI used to think the dark had answers.\n\nSTRANGER\nMaybe it does. Or maybe it only helps you listen.\n\nA revelation.\n\nFADE OUT."
+    },
+    {
+      "id": "small-town-choice",
+      "lengths": ["short"],
+      "protagonists": ["Maya", "Arun"],
+      "antagonists": ["Society", "Tradition"],
+      "body": "EXT. VILLAGE SQUARE - DAY\n\nChildren run across dust. {{PROTAG}} stands before the old banyan tree, clutching a letter.\n\nVILLAGER\nYou know what happens when you leave?\n\n{{PROTAG}}\nI know what happens when I stay.\n\nShe walks away.\n\nCUT TO: A TRAIN PLATFORM."
+    },
+    {
+      "id": "memory-in-the-rain",
+      "lengths": ["medium", "long"],
+      "protagonists": ["Kabir", "Aisha"],
+      "antagonists": ["Regret", "Time"],
+      "body": "EXT. CITY STREET - NIGHT\n\nRain falls in silver streaks. {{PROTAG}} walks under flickering streetlights, holding a worn-out umbrella.\n\nA voice echoes.\n\n{{ANTAG}} (V.O.)\nYou can’t rewrite what’s already fading.\n\n{{PROTAG}}\nMaybe not. But I can remember it differently.\n\nHe smiles faintly, the city shimmering around him.\n\nFADE OUT."
+    }
+  ]
